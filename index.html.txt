@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS EC2 Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f5f9;
+            color: #1e293b;
+            text-align: center;
+        }
+        header {
+            background: #232f3e;
+            color: white;
+            padding: 30px;
+        }
+        main {
+            padding: 60px 20px;
+        }
+        .card {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+        footer {
+            background: #232f3e;
+            color: white;
+            padding: 15px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My AWS Cloud Website</h1>
+        <p>Learning AWS IAM and EC2</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Welcome!</h2>
+            <p>This website is hosted on an Amazon EC2 instance.</p>
+            <p>Through this project, I learned about:</p>
+            <p>IAM | EC2 | Security Groups | Apache Web Server</p>
+            <h3>Successfully Deployed!</h3>
+        </div>
+    </main>
+
+    <footer>
+        AWS EC2 Static Website Hosting Project
+    </footer>
+</body>
+</html>
